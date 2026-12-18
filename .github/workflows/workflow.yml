@@ -1,4 +1,5 @@
 name: CI workflow
+
 on:
   push:
     branches: ["main"]
@@ -8,4 +9,4 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    container: ython:3.9-slim
+    container: python:3.9-slim
